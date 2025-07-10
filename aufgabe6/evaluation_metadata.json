@@ -1,0 +1,381 @@
+{
+  "processing_info": {
+    "timestamp": "2025-07-10T21:11:52.140073",
+    "input_folder": "bilder_abzugeben/b",
+    "total_images": 12,
+    "successful_evaluations": 7,
+    "failed_evaluations": 0,
+    "rejected_images": 0,
+    "off_topic_images": 5
+  },
+  "results": {
+    "image_page11_1.png": {
+      "prediction_result": {
+        "predicted_class": "Transformation",
+        "confidence": 1.0,
+        "is_valid": true,
+        "rejection_reasons": [],
+        "all_probabilities": {
+          "Data Source": 1.009356376258097e-09,
+          "Data-Flow": 2.0255921939771326e-11,
+          "Data-Transfer-Process": 2.0399250864888696e-12,
+          "Excel-Tabelle": 1.0825228734245851e-11,
+          "Info-Object": 1.5086712989997864e-09,
+          "Transformation": 1.0
+        },
+        "entropy": 2.908734228039017e-08
+      },
+      "reference_image": "musterloesung/Transformation.png",
+      "evaluation": {
+        "steps": 3,
+        "mapping": 4,
+        "logic": 3,
+        "organization": 4,
+        "implementation": 3,
+        "total_score": 3.6,
+        "comment": "The transformation steps appear to be correctly ordered and the data mapping is clear and accurate. The business logic is present but could benefit from more detailed descriptions. The organization of the transformation process is good, but there is room for improvement in clarity. The technical implementation shows feasibility but lacks some detail.",
+        "classification_info": {
+          "predicted_class": "Transformation",
+          "confidence": 1.0,
+          "entropy": 2.908734228039017e-08,
+          "screening_result": "ACCEPT"
+        }
+      },
+      "timestamp": "2025-07-10T21:11:57.645261"
+    },
+    "apple-4522286_1280.png": {
+      "prediction_result": {
+        "predicted_class": "Data Source",
+        "confidence": 0.9999986886978149,
+        "is_valid": true,
+        "rejection_reasons": [],
+        "all_probabilities": {
+          "Data Source": 0.9999986886978149,
+          "Data-Flow": 3.440290541334434e-08,
+          "Data-Transfer-Process": 1.2846641084252042e-06,
+          "Excel-Tabelle": 4.8377261398224736e-12,
+          "Info-Object": 1.818072270509674e-08,
+          "Transformation": 4.380220838817728e-11
+        },
+        "entropy": 1.0969018169470815e-05
+      },
+      "reference_image": "musterloesung/Data Source.png",
+      "evaluation": {
+        "error": "OFF_TOPIC_IMAGE",
+        "predicted_class": "Data Source",
+        "confidence": 0.9999986886978149,
+        "total_score": 0,
+        "comment": "Image hors-sujet détectée par le pré-filtrage. Cette image ne correspond à aucune des catégories techniques attendues."
+      },
+      "timestamp": "2025-07-10T21:11:58.426841"
+    },
+    "9cf15a2bd62c48c09fb44cbd9a39058d.png": {
+      "prediction_result": {
+        "predicted_class": "Data-Flow",
+        "confidence": 1.0,
+        "is_valid": true,
+        "rejection_reasons": [],
+        "all_probabilities": {
+          "Data Source": 1.4514767172061531e-15,
+          "Data-Flow": 1.0,
+          "Data-Transfer-Process": 5.5220049300175586e-21,
+          "Excel-Tabelle": 2.3668727026048e-13,
+          "Info-Object": 5.055663714708571e-17,
+          "Transformation": 1.7576828122319033e-13
+        },
+        "entropy": 5.3192725754067314e-12
+      },
+      "reference_image": "musterloesung/Data-Flow.png",
+      "evaluation": {
+        "entities": 3,
+        "flows": 3,
+        "clarity": 3,
+        "accuracy": 3,
+        "completeness": 3,
+        "total_score": 3.0,
+        "comment": "The diagram shows clear representation of entities and data flows. The labels are accurate and the flow logic follows standard practices. All components from the reference are present, though some connections could be clearer.",
+        "classification_info": {
+          "predicted_class": "Data-Flow",
+          "confidence": 1.0,
+          "entropy": 5.3192725754067314e-12,
+          "screening_result": "ACCEPT"
+        }
+      },
+      "timestamp": "2025-07-10T21:12:02.230145"
+    },
+    "202f2ad566ea4e8c9c39efc8fa407e41.png": {
+      "prediction_result": {
+        "predicted_class": "Data-Transfer-Process",
+        "confidence": 1.0,
+        "is_valid": true,
+        "rejection_reasons": [],
+        "all_probabilities": {
+          "Data Source": 6.061764582939005e-32,
+          "Data-Flow": 8.55405172794715e-36,
+          "Data-Transfer-Process": 1.0,
+          "Excel-Tabelle": 1.5542399472109015e-30,
+          "Info-Object": 1.131898204086166e-33,
+          "Transformation": 1.5091917769553984e-32
+        },
+        "entropy": 2.0961091870773358e-29
+      },
+      "reference_image": "musterloesung/Data-Transfer-Process.png",
+      "evaluation": {
+        "flow": 3,
+        "steps": 3,
+        "dependencies": 3,
+        "clarity": 3,
+        "conformance": 3,
+        "total_score": 3.0,
+        "comment": "The image shows a detailed data transfer process with clear representation of the source-to-target flow, accurate process steps, proper scheduling and dependencies, and a clean and readable visual layout. The technical conformance is also well-maintained, indicating that the data transfer process follows expected patterns.",
+        "classification_info": {
+          "predicted_class": "Data-Transfer-Process",
+          "confidence": 1.0,
+          "entropy": 2.0961091870773358e-29,
+          "screening_result": "ACCEPT"
+        }
+      },
+      "timestamp": "2025-07-10T21:12:07.428863"
+    },
+    "cat-551554_1280.jpg": {
+      "prediction_result": {
+        "predicted_class": "Info-Object",
+        "confidence": 0.8703442811965942,
+        "is_valid": true,
+        "rejection_reasons": [],
+        "all_probabilities": {
+          "Data Source": 0.12902402877807617,
+          "Data-Flow": 0.0005993922823108733,
+          "Data-Transfer-Process": 3.295307067219255e-07,
+          "Excel-Tabelle": 3.036752423213329e-05,
+          "Info-Object": 0.8703442811965942,
+          "Transformation": 1.537790012662299e-06
+        },
+        "entropy": 0.21758502783686492
+      },
+      "reference_image": "musterloesung/Info-Object.png",
+      "evaluation": {
+        "error": "OFF_TOPIC_IMAGE",
+        "predicted_class": "Info-Object",
+        "confidence": 0.8703442811965942,
+        "total_score": 0,
+        "comment": "Image hors-sujet détectée par le pré-filtrage. Cette image ne correspond à aucune des catégories techniques attendues."
+      },
+      "timestamp": "2025-07-10T21:12:08.175016"
+    },
+    "bird-9432600_1280.jpg": {
+      "prediction_result": {
+        "predicted_class": "Data Source",
+        "confidence": 0.8312737345695496,
+        "is_valid": true,
+        "rejection_reasons": [],
+        "all_probabilities": {
+          "Data Source": 0.8312737345695496,
+          "Data-Flow": 0.0007011708803474903,
+          "Data-Transfer-Process": 0.15126575529575348,
+          "Excel-Tabelle": 0.0033980601001530886,
+          "Info-Object": 0.011897968128323555,
+          "Transformation": 0.0014632244128733873
+        },
+        "entropy": 0.29356530415848225
+      },
+      "reference_image": "musterloesung/Data Source.png",
+      "evaluation": {
+        "error": "OFF_TOPIC_IMAGE",
+        "predicted_class": "Data Source",
+        "confidence": 0.8312737345695496,
+        "total_score": 0,
+        "comment": "Image hors-sujet détectée par le pré-filtrage. Cette image ne correspond à aucune des catégories techniques attendues."
+      },
+      "timestamp": "2025-07-10T21:12:08.907848"
+    },
+    "8df45664ea9540a3b47092a8eb51944d.png": {
+      "prediction_result": {
+        "predicted_class": "Excel-Tabelle",
+        "confidence": 1.0,
+        "is_valid": true,
+        "rejection_reasons": [],
+        "all_probabilities": {
+          "Data Source": 2.397235878287661e-24,
+          "Data-Flow": 2.5191754993263283e-29,
+          "Data-Transfer-Process": 1.9280024419467813e-34,
+          "Excel-Tabelle": 1.0,
+          "Info-Object": 4.282562086920949e-23,
+          "Transformation": 1.1637749918790527e-29
+        },
+        "entropy": 5.811581325404078e-22
+      },
+      "reference_image": "musterloesung/Excel-Tabelle.png",
+      "evaluation": {
+        "headers": 4,
+        "values": 4,
+        "layout": 4,
+        "formatting": 3,
+        "completeness": 4,
+        "total_score": 4.0,
+        "comment": "The table has clear headers, accurate and consistent data values, a well-organized layout, appropriate formatting, and contains all required information from the reference. However, the formatting could be improved by adding borders and gridlines for better readability.",
+        "classification_info": {
+          "predicted_class": "Excel-Tabelle",
+          "confidence": 1.0,
+          "entropy": 5.811581325404078e-22,
+          "screening_result": "ACCEPT"
+        }
+      },
+      "timestamp": "2025-07-10T21:12:13.793021"
+    },
+    "1ac3c955726e4ee2831ebf621db28715.jpeg": {
+      "prediction_result": {
+        "predicted_class": "Data Source",
+        "confidence": 1.0,
+        "is_valid": true,
+        "rejection_reasons": [],
+        "all_probabilities": {
+          "Data Source": 1.0,
+          "Data-Flow": 1.968491334529193e-18,
+          "Data-Transfer-Process": 5.5547292433051274e-14,
+          "Excel-Tabelle": 2.4441436786765806e-17,
+          "Info-Object": 8.928484299756934e-16,
+          "Transformation": 6.703432263803669e-20
+        },
+        "entropy": 7.256337543880954e-13
+      },
+      "reference_image": "musterloesung/Data Source.png",
+      "evaluation": {
+        "representation": 4,
+        "connection": 3,
+        "structure": 4,
+        "clarity": 4,
+        "accuracy": 4,
+        "total_score": 4.0,
+        "comment": "The data source diagram is clearly identified and represented. Connection details such as file paths and system codepage are visible and accurate. The data structure is properly formatted with tables and files listed. The representation is clear and readable, though some text fields could be more concise for better readability. The technical accuracy matches the technical standards expected for a data source diagram.",
+        "classification_info": {
+          "predicted_class": "Data Source",
+          "confidence": 1.0,
+          "entropy": 7.256337543880954e-13,
+          "screening_result": "ACCEPT"
+        }
+      },
+      "timestamp": "2025-07-10T21:12:19.259061"
+    },
+    "e6d21434b236467e90ac6ebdafecbe98.png": {
+      "prediction_result": {
+        "predicted_class": "Info-Object",
+        "confidence": 1.0,
+        "is_valid": true,
+        "rejection_reasons": [],
+        "all_probabilities": {
+          "Data Source": 2.768062200893956e-13,
+          "Data-Flow": 1.2985810649013274e-08,
+          "Data-Transfer-Process": 4.950865273301019e-10,
+          "Excel-Tabelle": 1.6361165200429184e-10,
+          "Info-Object": 1.0,
+          "Transformation": 2.541915122833416e-09
+        },
+        "entropy": 1.6746342773268753e-07
+      },
+      "reference_image": "musterloesung/Info-Object.png",
+      "evaluation": {
+        "hierarchy": 3,
+        "naming": 3,
+        "layout": 3,
+        "conformance": 3,
+        "accuracy": 3,
+        "total_score": 3.0,
+        "comment": "The hierarchical structure is clear and follows the reference model. Object and attribute names are precise and appropriate. The visual layout is well-organized, and the model conforms to the reference structure. The technical accuracy of the relationships and data types is correct.",
+        "classification_info": {
+          "predicted_class": "Info-Object",
+          "confidence": 1.0,
+          "entropy": 1.6746342773268753e-07,
+          "screening_result": "ACCEPT"
+        }
+      },
+      "timestamp": "2025-07-10T21:12:24.069331"
+    },
+    "pyramid-7407523_1280.png": {
+      "prediction_result": {
+        "predicted_class": "Data Source",
+        "confidence": 0.9573462605476379,
+        "is_valid": true,
+        "rejection_reasons": [],
+        "all_probabilities": {
+          "Data Source": 0.9573462605476379,
+          "Data-Flow": 0.0001334651024080813,
+          "Data-Transfer-Process": 0.002942116232588887,
+          "Excel-Tabelle": 3.368547595528071e-06,
+          "Info-Object": 0.03698525205254555,
+          "Transformation": 0.0025894399732351303
+        },
+        "entropy": 0.11021856019088903
+      },
+      "reference_image": "musterloesung/Data Source.png",
+      "evaluation": {
+        "representation": 0,
+        "connection": 0,
+        "structure": 0,
+        "clarity": 0,
+        "accuracy": 0,
+        "total_score": 0.0,
+        "comment": "OFF-TOPIC: This image does not contain a data source diagram. It appears to be a pyramid with colored stripes. Expected: Technical diagram showing data sources, databases, or data connections.",
+        "classification_info": {
+          "predicted_class": "Data Source",
+          "confidence": 0.9573462605476379,
+          "entropy": 0.11021856019088903,
+          "screening_result": "ACCEPT"
+        }
+      },
+      "timestamp": "2025-07-10T21:12:28.910925"
+    },
+    "lemons-986304_1280.jpg": {
+      "prediction_result": {
+        "predicted_class": "Info-Object",
+        "confidence": 0.9991975426673889,
+        "is_valid": true,
+        "rejection_reasons": [],
+        "all_probabilities": {
+          "Data Source": 1.2677729728238774e-06,
+          "Data-Flow": 0.000801099871750921,
+          "Data-Transfer-Process": 9.946247818415355e-12,
+          "Excel-Tabelle": 7.84775711082375e-09,
+          "Info-Object": 0.9991975426673889,
+          "Transformation": 2.2677958686281863e-14
+        },
+        "entropy": 0.0036449964088333345
+      },
+      "reference_image": "musterloesung/Info-Object.png",
+      "evaluation": {
+        "error": "OFF_TOPIC_IMAGE",
+        "predicted_class": "Info-Object",
+        "confidence": 0.9991975426673889,
+        "total_score": 0,
+        "comment": "Image hors-sujet détectée par le pré-filtrage. Cette image ne correspond à aucune des catégories techniques attendues."
+      },
+      "timestamp": "2025-07-10T21:12:29.673623"
+    },
+    "avocados-6757663_1280.jpg": {
+      "prediction_result": {
+        "predicted_class": "Info-Object",
+        "confidence": 0.9999980926513672,
+        "is_valid": true,
+        "rejection_reasons": [],
+        "all_probabilities": {
+          "Data Source": 1.1719536132659414e-06,
+          "Data-Flow": 6.972726964704634e-07,
+          "Data-Transfer-Process": 1.1059664468959785e-11,
+          "Excel-Tabelle": 7.807678947813201e-10,
+          "Info-Object": 0.9999980926513672,
+          "Transformation": 2.067953013690227e-14
+        },
+        "entropy": 1.552298825785696e-05
+      },
+      "reference_image": "musterloesung/Info-Object.png",
+      "evaluation": {
+        "error": "OFF_TOPIC_IMAGE",
+        "predicted_class": "Info-Object",
+        "confidence": 0.9999980926513672,
+        "total_score": 0,
+        "comment": "Image hors-sujet détectée par le pré-filtrage. Cette image ne correspond à aucune des catégories techniques attendues."
+      },
+      "timestamp": "2025-07-10T21:12:30.422673"
+    }
+  }
+}
