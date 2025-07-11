@@ -1,0 +1,17 @@
+{
+  "processing_info": {
+    "timestamp": "2025-07-11T03:00:17.414133",
+    "input_folder": "/workspace/DataScience_Projekt/entpackt/text",
+    "total_images": 1,
+    "successful_evaluations": 0,
+    "failed_evaluations": 1,
+    "rejected_images": 0,
+    "off_topic_images": 0
+  },
+  "results": {
+    "074d46f7f2e44e95bba5096234f9bc75.png": {
+      "error": "CLASSIFICATION_ERROR",
+      "details": "name 'transform' is not defined"
+    }
+  }
+}
